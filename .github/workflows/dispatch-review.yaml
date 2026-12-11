@@ -65,7 +65,7 @@ jobs:
     # on the next PR event in repos using this template. This is intentional —
     # operators who need pinned stability should replace @main with a commit SHA
     # and update it in lock-step with plugin version bumps.
-    uses: nsheaps/agents/.github/workflows/review-dispatch.yaml@0f2ce659faccbe128963b7a36b8b3ed91ec43e7e # main
+    uses: nsheaps/agents/.github/workflows/review-dispatch.yaml@ee1bb1a6ed7a71357c45091eebc039a8ad242d07 # main
     # secrets: inherit doesn't pass cross-repo (GitHub limitation).
     secrets:
       AUTOMATION_GITHUB_APP_ID: ${{ secrets.AUTOMATION_GITHUB_APP_ID }}
