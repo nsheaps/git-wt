@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.83](https://github.com/nsheaps/git-wt/compare/v0.6.82...v0.6.83) (2026-12-22)
+
+### Maintenance
+
+* **deps:** update yarn to v4.19.0 ([#49](https://github.com/nsheaps/git-wt/issues/49)) ([4e5b290](https://github.com/nsheaps/git-wt/commit/4e5b2905ae2abdfc4a2f90ef1476962cb66a91d1))
+
 ## [0.6.82](https://github.com/nsheaps/git-wt/compare/v0.6.81...v0.6.82) (2026-11-06)
 
 ### Maintenance
