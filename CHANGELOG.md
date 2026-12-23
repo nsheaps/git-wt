@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.84](https://github.com/nsheaps/git-wt/compare/v0.6.83...v0.6.84) (2026-12-23)
+
+### Maintenance
+
+* **deps:** update dependency release-it to ^21.1.3 ([#50](https://github.com/nsheaps/git-wt/issues/50)) ([6a3683c](https://github.com/nsheaps/git-wt/commit/6a3683c7b487e21ffd6a56f8fa65fae8aeda5597))
+
 ## [0.6.83](https://github.com/nsheaps/git-wt/compare/v0.6.82...v0.6.83) (2026-12-22)
 
 ### Maintenance
