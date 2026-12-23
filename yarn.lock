@@ -966,7 +966,7 @@ __metadata:
   resolution: "git-wt@workspace:."
   dependencies:
     "@release-it/conventional-changelog": "npm:^12.0.2"
-    release-it: "npm:^21.1.2"
+    release-it: "npm:^21.1.3"
   languageName: unknown
   linkType: soft
 
@@ -1441,7 +1441,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"release-it@npm:^21.1.2":
+"release-it@npm:^21.1.3":
   version: 21.3.0
   resolution: "release-it@npm:21.3.0"
   dependencies:
