@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.6.86](https://github.com/nsheaps/git-wt/compare/v0.6.85...v0.6.86) (2027-01-01)
+
+### Maintenance
+
+* **deps:** update nsheaps/agents digest to 83352d1 ([7b03717](https://github.com/nsheaps/git-wt/commit/7b037173f630e4b95e075173951ecd5a06fa6923))
+
 ## [0.6.85](https://github.com/nsheaps/git-wt/compare/v0.6.84...v0.6.85) (2026-12-24)
 
 ### Maintenance
